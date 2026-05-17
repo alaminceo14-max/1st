@@ -205,6 +205,18 @@ a {
     color: #fff;
 }
 
+.contact-form .btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.form-status {
+    margin-top: 10px;
+    font-weight: 500;
+    min-height: 1.2em;
+}
+
 /* Footer */
 .footer {
     background: #1f2937;
